@@ -1,0 +1,26 @@
+{
+  "name": "practical",
+  "version": "1.0.0",
+  "description": "practical exam",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pratyushraghuv/Practical_exam.git"
+  },
+  "author": "pratyush",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pratyushraghuv/Practical_exam/issues"
+  },
+  "homepage": "https://github.com/pratyushraghuv/Practical_exam#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
